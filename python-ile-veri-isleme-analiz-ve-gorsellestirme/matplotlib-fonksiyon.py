@@ -1,0 +1,41 @@
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-10, 10, 400)
+
+plt.figure(figsize=(8, 5))
+plt.plot(x, x, color="royalblue", label="y = x")
+plt.title("Doğrusal Fonksiyon: y = x")
+plt.xlabel("x ekseni")
+plt.ylabel("y ekseni")
+plt.grid(True)
+plt.legend()
+plt.show()
+
+plt.figure(figsize=(8, 5))
+plt.plot(x, x**2, color="seagreen", label="y = x²")
+plt.title("İkinci Dereceden Fonksiyon: y = x²")
+plt.xlabel("x ekseni")
+plt.ylabel("y ekseni")
+plt.grid(True)
+plt.legend()
+plt.show()
+
+plt.figure(figsize=(8, 5))
+plt.plot(x, x**3, color="darkorange", label="y = x³")
+plt.title("Üçüncü Dereceden Fonksiyon: y = x³")
+plt.xlabel("x ekseni")
+plt.ylabel("y ekseni")
+plt.grid(True)
+plt.legend()
+plt.show()
+
+plt.figure(figsize=(8, 5))
+plt.plot(x, np.sin(x), color="crimson", label="y = sin(x)")
+plt.plot(x, np.cos(x), color="purple", label="y = cos(x)")
+plt.title("Sinüs ve Kosinüs Fonksiyonları")
+plt.xlabel("x ekseni (radyan)")
+plt.ylabel("y ekseni")
+plt.grid(True)
+plt.legend()
+plt.show()
